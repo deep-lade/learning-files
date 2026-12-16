@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1786735275 source:c:\users\deep\downloads\browser\firstyear101\pin_checker\main.c
+	<stdio.h>
+	<stdlib.h>
+
